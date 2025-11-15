@@ -1,0 +1,1755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prime Plumbing | 24/7 Friendly Plumbers in 21036 | Family-Owned & A+ Rated</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Prime Plumbing is a family-owned, BBB A+ rated plumber serving 21036. Open 24hrs for leak repair, drain cleaning, water heaters & more. Flat rate pricing & guaranteed repairs." />
+  <style>
+    :root {
+      --primary: #0d47a1;
+      --primary-light: #1976d2;
+      --primary-dark: #0b3a82;
+      --accent: #ffb300;
+      --bg: #f4f7fb;
+      --text-main: #102a43;
+      --text-muted: #5a6f8c;
+      --white: #ffffff;
+      --border-soft: #dde4f0;
+      --shadow-soft: 0 10px 30px rgba(13, 71, 161, 0.12);
+      --radius-lg: 16px;
+      --radius-md: 10px;
+      --radius-pill: 999px;
+      --spacing: 1.25rem;
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #e3f2fd 0, #f4f7fb 45%, #e8f0ff 100%);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(13, 71, 161, 0.96);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      color: #e3f2fd;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .nav-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #ffb300, #ffd54f);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: #0d47a1;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+      font-size: 1.1rem;
+    }
+
+    .nav-title {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-sub {
+      font-size: 0.78rem;
+      color: #bbdefb;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.25rem;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: width 0.2s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 0.4rem 0.9rem;
+      border-radius: var(--radius-pill);
+      background: var(--accent);
+      color: #1a237e;
+      font-weight: 800;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.28);
+      white-space: nowrap;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    .section {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 3.25rem 1.25rem;
+    }
+
+    .section + .section {
+      margin-top: 0.75rem;
+    }
+
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 0.8rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .section-subtitle {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 640px;
+      margin-bottom: 1.75rem;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: center;
+      padding-top: 3.5rem;
+      padding-bottom: 3.5rem;
+    }
+
+    .hero-left {
+      position: relative;
+    }
+
+    .hero-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.25rem 0.7rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255,255,255,0.4);
+      background: rgba(13, 71, 161, 0.88);
+      color: #e3f2fd;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    }
+
+    .badge-accent {
+      background: #ffb300;
+      color: #1a237e;
+      border-color: #ffca28;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 3vw + 1rem, 2.9rem);
+      line-height: 1.1;
+      font-weight: 900;
+      color: var(--primary-dark);
+      text-shadow: 0 2px 0 rgba(255,255,255,0.9);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title span {
+      color: var(--primary-light);
+    }
+
+    .hero-subtitle {
+      font-size: 1.02rem;
+      color: var(--text-main);
+      max-width: 600px;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.95rem 1.8rem;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #ffb300, #ffd54f);
+      color: #1a237e;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      border: none;
+      box-shadow: 0 10px 18px rgba(0,0,0,0.25);
+      cursor: pointer;
+    }
+
+    .btn-primary span {
+      font-size: 1.25rem;
+    }
+
+    .hero-phone-text {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .hero-meta strong {
+      color: var(--primary-dark);
+    }
+
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.95);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      padding: 1.4rem 1.5rem;
+      border: 1px solid rgba(13, 71, 161, 0.12);
+    }
+
+    .hero-card-title {
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+      color: var(--primary-dark);
+    }
+
+    .hero-card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem 1.2rem;
+      font-size: 0.9rem;
+    }
+
+    .hero-card-label {
+      font-weight: 600;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .hero-card-value {
+      font-weight: 700;
+    }
+
+    .hero-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.8rem;
+      font-size: 0.78rem;
+    }
+
+    .hero-pill {
+      padding: 0.25rem 0.7rem;
+      border-radius: var(--radius-pill);
+      background: #e3f2fd;
+      color: var(--primary-dark);
+      font-weight: 600;
+      border: 1px solid #bbdefb;
+    }
+
+    .hero-trust {
+      margin-top: 1.1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .hero-trust strong {
+      color: var(--primary-dark);
+    }
+
+    /* Cards grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.3rem;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: var(--spacing);
+      box-shadow: 0 12px 20px rgba(15, 36, 84, 0.07);
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .card-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: #e3f2fd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    .card-title {
+      font-weight: 800;
+      color: var(--primary-dark);
+      font-size: 1.02rem;
+    }
+
+    .card-body {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .card-list {
+      margin-top: 0.4rem;
+      padding-left: 1.2rem;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .card-footer-link {
+      margin-top: 0.6rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Why choose us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 1.8rem;
+    }
+
+    .pill-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    .pill-list li {
+      background: rgba(255,255,255,0.95);
+      border-radius: var(--radius-pill);
+      padding: 0.5rem 0.9rem;
+      font-size: 0.87rem;
+      border: 1px solid var(--border-soft);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      box-shadow: 0 6px 12px rgba(15, 36, 84, 0.06);
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .why-highlight {
+      background: var(--primary);
+      border-radius: var(--radius-lg);
+      padding: 1.1rem 1rem;
+      color: #e3f2fd;
+      font-size: 0.9rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .why-highlight strong {
+      color: #fffde7;
+    }
+
+    /* Testimonials */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.3rem;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 10px 18px rgba(15, 36, 84, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+    }
+
+    .testimonial-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .stars {
+      color: #fdd835;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .testimonial-name {
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .testimonial-text {
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    /* Service area / safety */
+    .service-area-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 1.6rem;
+    }
+
+    .service-area-box,
+    .safety-box {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: 1.2rem 1.3rem;
+      box-shadow: 0 8px 18px rgba(15, 36, 84, 0.05);
+      font-size: 0.93rem;
+    }
+
+    .service-area-box h3,
+    .safety-box h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .safety-list {
+      padding-left: 1.1rem;
+      margin-top: 0.25rem;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    /* Full services page sections */
+    .service-block {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: 1.3rem 1.4rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 8px 18px rgba(15, 36, 84, 0.06);
+    }
+
+    .service-block h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .service-tagline {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.6rem;
+      font-style: italic;
+    }
+
+    .service-block p {
+      font-size: 0.92rem;
+      margin-bottom: 0.55rem;
+      color: var(--text-main);
+    }
+
+    .service-block ul {
+      font-size: 0.9rem;
+      padding-left: 1.2rem;
+      margin-bottom: 0.55rem;
+      color: var(--text-main);
+    }
+
+    .service-block ul li {
+      margin-bottom: 0.15rem;
+    }
+
+    .service-cta {
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      margin-top: 0.3rem;
+    }
+
+    /* About page */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 1.8rem;
+    }
+
+    .about-box {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: 1.3rem 1.4rem;
+      box-shadow: 0 8px 18px rgba(15, 36, 84, 0.05);
+      font-size: 0.93rem;
+    }
+
+    .about-box h3 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 0.4rem;
+      color: var(--primary-dark);
+    }
+
+    .values-list {
+      padding-left: 1.2rem;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .owner-highlight {
+      background: #e3f2fd;
+      border-radius: var(--radius-md);
+      padding: 0.7rem 0.8rem;
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
+      color: var(--primary-dark);
+    }
+
+    /* Contact page */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 1.6rem;
+    }
+
+    .contact-box {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      padding: 1.2rem 1.3rem;
+      box-shadow: 0 8px 18px rgba(15, 36, 84, 0.05);
+      font-size: 0.93rem;
+    }
+
+    .contact-box h3 {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 0.4rem;
+      color: var(--primary-dark);
+    }
+
+    .contact-highlight {
+      font-size: 0.9rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-callout {
+      background: #e3f2fd;
+      border-radius: var(--radius-md);
+      padding: 0.7rem 0.9rem;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+      color: var(--primary-dark);
+    }
+
+    .contact-details p {
+      font-size: 0.9rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-fields-list {
+      padding-left: 1.2rem;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    /* SEO package section (for reference, not visible nav) */
+    .seo-note {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .seo-list {
+      font-size: 0.88rem;
+      padding-left: 1.2rem;
+      color: var(--text-main);
+    }
+
+    .seo-list li {
+      margin-bottom: 0.2rem;
+    }
+
+    footer {
+      background: #0b3a82;
+      color: #e3f2fd;
+      margin-top: 2.5rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 1.6rem 1.25rem 1.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.2rem;
+      font-size: 0.85rem;
+    }
+
+    .footer-col strong {
+      display: block;
+      font-weight: 800;
+      margin-bottom: 0.2rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.8rem;
+    }
+
+    .footer-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.3rem;
+    }
+
+    .footer-badge {
+      padding: 0.25rem 0.55rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(187, 222, 251, 0.5);
+      font-size: 0.78rem;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-bottom: 1.2rem;
+      font-size: 0.78rem;
+      color: #bbdefb;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero,
+      .why-grid,
+      .service-area-wrap,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding-top: 2.4rem;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pill-list {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 2.5rem 1.1rem;
+      }
+
+      .hero-card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <nav class="nav">
+        <div class="nav-brand">
+          <div class="nav-logo">PP</div>
+          <div>
+            <div class="nav-title">Prime Plumbing</div>
+            <div class="nav-sub">Friendly • 24/7 • Family-Owned</div>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="tel:14103766164" class="nav-cta">Call (410) 376-6164</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Homepage -->
+      <section id="home" class="section">
+        <div class="hero">
+          <div class="hero-left">
+            <div class="hero-badge-row">
+              <span class="badge">Serving 21036 & Nearby Areas</span>
+              <span class="badge badge-accent">Family-Owned & Operated</span>
+              <span class="badge">13+ Years in Business</span>
+            </div>
+            <h1 class="hero-title">
+              Friendly, <span>24/7 Local Plumbers</span> You Can Trust.
+            </h1>
+            <p class="hero-subtitle">
+              Prime Plumbing delivers fast, professional plumbing service for homes and small businesses in the 21036 area. From leaks and clogs to water heaters and sewer repairs, our <strong>family-owned &amp; operated</strong> team has been keeping pipes flowing smoothly for over <strong>13 years</strong>.
+            </p>
+            <div class="hero-cta-row">
+              <a href="tel:14103766164" class="btn-primary">
+                <span>📞</span>
+                <strong>Call Now – (410) 376-6164</strong>
+              </a>
+              <div class="hero-phone-text">
+                <strong>Open 24hrs</strong> • 24/7 Emergency Service • Flat Rate Pricing
+              </div>
+            </div>
+            <div class="hero-meta">
+              <span><strong>BBB Accredited A+ Rated</strong></span>
+              <span>•</span>
+              <span>Guaranteed Repairs</span>
+              <span>•</span>
+              <span>Respectful, clean, and professional technicians</span>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="hero-card">
+              <div class="hero-card-title">Quick Snapshot</div>
+              <div class="hero-card-grid">
+                <div>
+                  <div class="hero-card-label">Business Name</div>
+                  <div class="hero-card-value">Prime Plumbing</div>
+                </div>
+                <div>
+                  <div class="hero-card-label">Location</div>
+                  <div class="hero-card-value">21036 & Area</div>
+                </div>
+                <div>
+                  <div class="hero-card-label">Owner</div>
+                  <div class="hero-card-value">Family Owned</div>
+                </div>
+                <div>
+                  <div class="hero-card-label">Years in Business</div>
+                  <div class="hero-card-value">13+ Years</div>
+                </div>
+                <div>
+                  <div class="hero-card-label">Emergency</div>
+                  <div class="hero-card-value">Open 24hrs</div>
+                </div>
+                <div>
+                  <div class="hero-card-label">Primary CTA</div>
+                  <div class="hero-card-value">Phone Calls</div>
+                </div>
+              </div>
+              <div class="hero-pill-row">
+                <span class="hero-pill">BBB Accredited A+ Rated</span>
+                <span class="hero-pill">24/7 Emergency Service</span>
+                <span class="hero-pill">Flat Rate Pricing</span>
+                <span class="hero-pill">Guaranteed Repairs</span>
+              </div>
+              <div class="hero-trust">
+                We show up on time, wear <strong>footies over our shoes</strong> to protect your floors, and explain every step so you always know what’s happening.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service overview -->
+        <h2 class="section-title">Services at a Glance</h2>
+        <p class="section-subtitle">
+          One reliable, friendly plumbing company for all your needs. Prime Plumbing offers a complete line of services with <strong>flat rate pricing</strong> and <strong>guaranteed repairs</strong>.
+        </p>
+
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-header">
+              <div class="card-icon">💧</div>
+              <div class="card-title">Leak Detection &amp; Repair</div>
+            </div>
+            <div class="card-body">
+              Track down hidden leaks before they become costly damage. We find and repair leaks in walls, ceilings, floors, and underground water lines.
+              <ul class="card-list">
+                <li>High water bill mystery</li>
+                <li>Damp spots or stains</li>
+                <li>Sound of running water</li>
+              </ul>
+            </div>
+            <div class="card-footer-link">
+              Call for Leak Repair &raquo;
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-icon">🚿</div>
+              <div class="card-title">Faucets &amp; Fixtures</div>
+            </div>
+            <div class="card-body">
+              Install or repair faucets, showerheads, and fixtures so they look great and work perfectly in kitchens, baths, and laundry rooms.
+              <ul class="card-list">
+                <li>Install faucet</li>
+                <li>Repair faucet</li>
+                <li>Fixture upgrades</li>
+              </ul>
+            </div>
+            <div class="card-footer-link">
+              Explore Faucet Services &raquo;
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-icon">🌀</div>
+              <div class="card-title">Drain Cleaning</div>
+            </div>
+            <div class="card-body">
+              Professional tools to safely <strong>unclog drains</strong> and keep them flowing—sinks, tubs, toilets, and main lines.
+              <ul class="card-list">
+                <li>Slow or standing water</li>
+                <li>Recurring clogs</li>
+                <li>Gurgling drains</li>
+              </ul>
+            </div>
+            <div class="card-footer-link">
+              Schedule Drain Service &raquo;
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-icon">🔥</div>
+              <div class="card-title">Water Heaters</div>
+            </div>
+            <div class="card-body">
+              Reliable <strong>install water heater</strong> and <strong>repair water heater</strong> services to keep hot water ready when you are.
+              <ul class="card-list">
+                <li>No hot water</li>
+                <li>Leaking tank</li>
+                <li>Temperature issues</li>
+              </ul>
+            </div>
+            <div class="card-footer-link">
+              Learn About Water Heaters &raquo;
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-icon">🗑️</div>
+              <div class="card-title">Garbage Disposals</div>
+            </div>
+            <div class="card-body">
+              Expert <strong>install garbage disposal</strong> and <strong>repair garbage disposal</strong> for smooth, quiet kitchen operation.
+              <ul class="card-list">
+                <li>Humming but not grinding</li>
+                <li>Frequent jams</li>
+                <li>Leaks under the sink</li>
+              </ul>
+            </div>
+            <div class="card-footer-link">
+              Fix or Install a Disposal &raquo;
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-icon">🔧</div>
+              <div class="card-title">Pipes, Sewer &amp; More</div>
+            </div>
+            <div class="card-body">
+              Tough problems like <strong>repair pipe</strong>, <strong>repair sewer</strong>, <strong>repair shower</strong>, &amp; <strong>repair toilet</strong> are handled quickly and safely.
+              <ul class="card-list">
+                <li>Sewer smells or backups</li>
+                <li>Burst or frozen pipes</li>
+                <li>Toilet and shower issues</li>
+              </ul>
+            </div>
+            <div class="card-footer-link">
+              View All Services &raquo;
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why choose us -->
+      <section class="section">
+        <h2 class="section-title">Why Choose Prime Plumbing</h2>
+        <p class="section-subtitle">
+          You deserve a plumber who is as friendly as they are skilled. We combine expert plumbing with a warm, respectful approach that makes every visit easy and stress-free.
+        </p>
+
+        <div class="why-grid">
+          <div>
+            <ul class="pill-list">
+              <li>
+                <span class="pill-dot"></span>
+                Family-owned &amp; operated for 13+ years
+              </li>
+              <li>
+                <span class="pill-dot"></span>
+                Open 24hrs &amp; 24/7 emergency service
+              </li>
+              <li>
+                <span class="pill-dot"></span>
+                BBB Accredited with an A+ rating
+              </li>
+              <li>
+                <span class="pill-dot"></span>
+                Flat rate pricing – no surprise bills
+              </li>
+              <li>
+                <span class="pill-dot"></span>
+                Guaranteed repairs on our work
+              </li>
+              <li>
+                <span class="pill-dot"></span>
+                Friendly techs who protect your floors
+              </li>
+            </ul>
+          </div>
+          <div class="why-highlight">
+            <strong>We treat your home like our own.</strong>  
+            Our technicians arrive on time, wear footies over their shoes, protect your floors and fixtures, and walk you through each step so you always know what’s happening and why. You’ll get professional results with a friendly, down-to-earth experience.
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section">
+        <h2 class="section-title">What Customers Are Saying</h2>
+        <p class="section-subtitle">
+          Real words from real customers who trusted Prime Plumbing with their homes in and around 21036.
+        </p>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-name">Anonymous</span>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p class="testimonial-text">
+              These guys showed up on time, diagnosed the issue; an unfortunate water line break and scheduled our service immediately
+            </p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-name">Anonymous</span>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p class="testimonial-text">
+              We're thrilled to hear that Prime Plumbing met your expectations with our prompt service and professional approach to your water line issue
+            </p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <span class="testimonial-name">Anonymous</span>
+              <span class="stars">★★★★★</span>
+            </div>
+            <p class="testimonial-text">
+              Good service. Very professional. The tech came in my house with Footies over his shoes making sure that my floors stayed clean. The tech did exceptional work. He was also very friendly.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service area & safety -->
+      <section class="section">
+        <h2 class="section-title">Service Area &amp; Professional Standards</h2>
+        <p class="section-subtitle">
+          Prime Plumbing is proud to serve homeowners and small businesses in the 21036 area and nearby communities with safe, professional plumbing every day of the year.
+        </p>
+
+        <div class="service-area-wrap">
+          <div class="service-area-box">
+            <h3>Service Area</h3>
+            <p>
+              We’re locally based in the <strong>21036</strong> area and regularly serve surrounding neighborhoods and nearby communities. Chances are, we’re already working on your street.
+            </p>
+            <p style="margin-top:0.4rem;">
+              Not sure if you’re in our service radius? A quick call is the fastest way to find out.
+            </p>
+            <p style="margin-top:0.6rem; font-weight:700;">
+              Call to check service area: <a href="tel:14103766164">(410) 376-6164</a>
+            </p>
+          </div>
+          <div class="safety-box">
+            <h3>Safety &amp; Professionalism</h3>
+            <p>
+              Your home and family’s safety are our top priorities. Every visit includes:
+            </p>
+            <ul class="safety-list">
+              <li>Background-checked, well-trained technicians</li>
+              <li>Footies over shoes to keep your floors clean</li>
+              <li>Neat workspaces and thorough clean-up</li>
+              <li>Proper tools, safety gear, and best practices</li>
+              <li>Licensed and insured plumbing services</li>
+              <li>Clear communication in plain, friendly language</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Services Page -->
+      <section id="services" class="section">
+        <h2 class="section-title">Full Plumbing Services</h2>
+        <p class="section-subtitle">
+          From everyday fixes to major emergencies, Prime Plumbing covers all your plumbing needs in 21036 with flat rate pricing, guaranteed repairs, and a friendly, family-owned touch.
+        </p>
+
+        <!-- Find & Repair Leak -->
+        <div class="service-block">
+          <h3>Find &amp; Repair Leak</h3>
+          <div class="service-tagline">Leak Detection &amp; Repair in 21036</div>
+          <p>
+            We specialize in <strong>leak detection and leak repair</strong>, locating hidden water leaks in walls, ceilings, floors, and underground lines before they cause major damage and high utility bills.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Sudden spike in water bill</li>
+            <li>Wet spots on walls, ceilings, or floors</li>
+            <li>Hear water running when everything is off</li>
+            <li>Musty smells or signs of mold</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li><strong>Inspect &amp; Listen</strong> – We talk through your issue and visually inspect problem areas.</li>
+            <li><strong>Leak Detection Tools</strong> – Use professional methods and tools to pinpoint hidden leaks.</li>
+            <li><strong>Explain &amp; Price</strong> – We explain what we found and present a clear, flat rate repair price.</li>
+            <li><strong>Repair Work</strong> – Repair or replace damaged pipes, fittings, or connections.</li>
+            <li><strong>Test &amp; Clean Up</strong> – Test for additional leaks and clean the workspace thoroughly.</li>
+          </ul>
+          <p><strong>Benefits of choosing Prime Plumbing:</strong></p>
+          <ul>
+            <li>Accurate detection, minimizing unnecessary wall cuts</li>
+            <li>24/7 availability for urgent leaks</li>
+            <li>Trusted, family-owned company with guaranteed repairs</li>
+          </ul>
+          <div class="service-cta">
+            For leak detection in 21036, call (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Install Faucet -->
+        <div class="service-block">
+          <h3>Install Faucet</h3>
+          <div class="service-tagline">Professional Faucet Installation</div>
+          <p>
+            Upgrade your kitchen or bathroom with <strong>professional faucet installation</strong>. We install homeowner-supplied faucets or help you choose a new one that fits your style and budget.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Old, corroded, or wobbly faucets</li>
+            <li>Outdated fixtures that no longer match your space</li>
+            <li>DIY attempts that didn’t go as planned</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Review your faucet and sink setup</li>
+            <li>Shut off water and safely remove the old faucet</li>
+            <li>Install new faucet, hardware, and connections</li>
+            <li>Seal, test, and check for leaks and proper function</li>
+            <li>Clean up the workspace and walk you through features</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Clean, neat installation that protects your counters and sinks</li>
+            <li>No leaks, drips, or loose fittings</li>
+            <li>Friendly techs who explain how to use new features</li>
+          </ul>
+          <div class="service-cta">
+            Ready for a faucet upgrade? Call (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Install Garbage Disposal -->
+        <div class="service-block">
+          <h3>Install Garbage Disposal</h3>
+          <div class="service-tagline">Garbage Disposal Installation</div>
+          <p>
+            Make kitchen cleanup faster and easier with a <strong>professionally installed garbage disposal</strong>. We install new units and replace old, noisy, or broken disposals.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Old disposal constantly jamming or tripping</li>
+            <li>Leaks under the kitchen sink</li>
+            <li>New homeowners wanting to add a disposal</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Evaluate existing plumbing and electrical connections</li>
+            <li>Remove the old disposal (if present)</li>
+            <li>Install and connect the new disposal properly</li>
+            <li>Test operation and check for leaks and unusual noises</li>
+            <li>Explain usage and maintenance tips</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Correct alignment and secure mounting</li>
+            <li>Reduced risk of leaks and clogs</li>
+            <li>Clear, upfront pricing and guaranteed workmanship</li>
+          </ul>
+          <div class="service-cta">
+            Book disposal installation at (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Install Water Heater -->
+        <div class="service-block">
+          <h3>Install Water Heater</h3>
+          <div class="service-tagline">Water Heater Installation in 21036</div>
+          <p>
+            We provide <strong>professional water heater installation</strong> for reliable hot water and long-lasting performance.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Old water heater failing or leaking</li>
+            <li>Not enough hot water for the household</li>
+            <li>Upgrading to a more efficient model</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Home evaluation and sizing recommendations</li>
+            <li>Removal and hauling away of your old unit</li>
+            <li>Install new water heater, venting, and connections</li>
+            <li>Fill, test temperature, and check all fittings</li>
+            <li>Walk through maintenance tips and safety checks</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Proper sizing for your family’s needs</li>
+            <li>Code-compliant installation</li>
+            <li>Backed by our guaranteed repairs and friendly support</li>
+          </ul>
+          <div class="service-cta">
+            For new water heaters, call (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Repair Faucet -->
+        <div class="service-block">
+          <h3>Repair Faucet</h3>
+          <div class="service-tagline">Stop Drips &amp; Wasted Water</div>
+          <p>
+            Stop that drip for good. We handle <strong>faucet repairs</strong> on kitchen, bathroom, and laundry room fixtures.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Leaking or dripping faucets</li>
+            <li>Difficulty turning handles</li>
+            <li>Low water flow at one faucet</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Diagnose the faucet type and issue</li>
+            <li>Replace cartridges, washers, or seals as needed</li>
+            <li>Reassemble and test for smooth operation</li>
+            <li>Check for leaks and clean up the work area</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Save money on water bills</li>
+            <li>Extend the life of your faucet</li>
+            <li>Quick, efficient service from friendly techs</li>
+          </ul>
+          <div class="service-cta">
+            Call now to repair a faucet: (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Repair Garbage Disposal -->
+        <div class="service-block">
+          <h3>Repair Garbage Disposal</h3>
+          <div class="service-tagline">Fix, Don’t Replace—When Possible</div>
+          <p>
+            If your disposal still has life left, we’ll <strong>repair the garbage disposal</strong> instead of replacing it unnecessarily.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Humming but not grinding</li>
+            <li>Won’t turn on at all</li>
+            <li>Frequent jams or clogs</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Safety check and power off</li>
+            <li>Inspect internal components and reset where possible</li>
+            <li>Clear jams and replace worn parts as needed</li>
+            <li>Test operation with water and appropriate scraps</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Honest advice: repair vs. replace</li>
+            <li>Lower cost when repair is an option</li>
+            <li>Friendly service with guaranteed repairs</li>
+          </ul>
+          <div class="service-cta">
+            Need disposal repair? Call (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Repair Pipe -->
+        <div class="service-block">
+          <h3>Repair Pipe</h3>
+          <div class="service-tagline">Pipe Repair &amp; Burst Pipe Help</div>
+          <p>
+            We provide <strong>pipe repair services</strong> for frozen, burst, corroded, or leaking pipes in and around 21036.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Burst pipes in cold weather</li>
+            <li>Corrosion on older piping</li>
+            <li>Visible leaks or damp spots</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Locate the damaged section of pipe</li>
+            <li>Turn off water and protect the surrounding area</li>
+            <li>Cut out and replace or repair the damaged pipe</li>
+            <li>Pressure-test the system and check for leaks</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Prevent serious water damage</li>
+            <li>Long-lasting repair solutions</li>
+            <li>24/7 emergency availability</li>
+          </ul>
+          <div class="service-cta">
+            For urgent pipe repair, call (410) 376-6164 immediately
+          </div>
+        </div>
+
+        <!-- Repair Sewer -->
+        <div class="service-block">
+          <h3>Repair Sewer</h3>
+          <div class="service-tagline">Sewer Line Repair &amp; Solutions</div>
+          <p>
+            Serious sewer issues can’t wait. We handle <strong>sewer line repair</strong> to restore proper drainage and protect your property.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Multiple drains backing up</li>
+            <li>Sewage smells in the home or yard</li>
+            <li>Wet, sunken spots in the lawn</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Initial inspection and drain testing</li>
+            <li>Locate the problem area with specialized tools</li>
+            <li>Present repair options and pricing</li>
+            <li>Perform repair or replacement work</li>
+            <li>Final testing and thorough clean-up</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Protects your home’s health and safety</li>
+            <li>Experienced technicians for complex repairs</li>
+            <li>Clear communication every step of the way</li>
+          </ul>
+          <div class="service-cta">
+            Sewer issues? Call (410) 376-6164 now
+          </div>
+        </div>
+
+        <!-- Repair Shower -->
+        <div class="service-block">
+          <h3>Repair Shower</h3>
+          <div class="service-tagline">Comfortable, Reliable Showers</div>
+          <p>
+            From temperature trouble to leaks, we provide <strong>shower repair</strong> services to keep your bathroom comfortable and efficient.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Inconsistent water temperature</li>
+            <li>Low pressure at the showerhead</li>
+            <li>Leaks from the shower valve or wall</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Evaluate shower valve, fixtures, and piping</li>
+            <li>Replace cartridges, stems, or worn components</li>
+            <li>Check for hidden leaks behind the wall</li>
+            <li>Test and adjust temperature and pressure</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Restores comfort to your daily routine</li>
+            <li>Prevents long-term water damage inside walls</li>
+            <li>Friendly, respectful technicians in your home</li>
+          </ul>
+          <div class="service-cta">
+            Get shower help at (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Repair Toilet -->
+        <div class="service-block">
+          <h3>Repair Toilet</h3>
+          <div class="service-tagline">Toilet Repairs Done Right</div>
+          <p>
+            We fix <strong>running, leaking, or clogged toilets</strong> quickly and cleanly.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Toilet constantly running</li>
+            <li>Leak at the base or tank</li>
+            <li>Frequent clogs or weak flushes</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Inspect tank components and connections</li>
+            <li>Replace fill valves, flappers, or wax rings as needed</li>
+            <li>Test flush and check for leaks</li>
+            <li>Clean up and ensure proper function</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Lower water waste and utility bills</li>
+            <li>Properly sealed and secure toilet</li>
+            <li>Professional, prompt service</li>
+          </ul>
+          <div class="service-cta">
+            For toilet repair, call (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Repair Water Heater -->
+        <div class="service-block">
+          <h3>Repair Water Heater</h3>
+          <div class="service-tagline">Restore Hot Water Fast</div>
+          <p>
+            If your water heater is acting up, we offer <strong>water heater repair</strong> to get hot water flowing again without always needing replacement.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>No hot water</li>
+            <li>Lukewarm or fluctuating temperatures</li>
+            <li>Noisy or leaking tank</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Inspect thermostat, elements, and components</li>
+            <li>Diagnose the exact cause of the issue</li>
+            <li>Present options: repair vs. replace</li>
+            <li>Complete repair and test system thoroughly</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Honest recommendations based on age and condition</li>
+            <li>Extend the life of your current heater when possible</li>
+            <li>Backed by our guaranteed repairs</li>
+          </ul>
+          <div class="service-cta">
+            No hot water? Call (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Unclog Drain -->
+        <div class="service-block">
+          <h3>Unclog Drain</h3>
+          <div class="service-tagline">Professional Drain Cleaning</div>
+          <p>
+            We perform <strong>professional drain cleaning</strong> for sinks, tubs, toilets, and more, using tools that go far beyond a simple plunger.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Slow drains</li>
+            <li>Standing water in tubs or sinks</li>
+            <li>Frequent clogs in the same drain</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Identify which drains are affected</li>
+            <li>Use appropriate tools (snakes, augers, etc.)</li>
+            <li>Break through clogs and clear the line</li>
+            <li>Flush and test for smooth drainage</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>Longer-lasting relief from clogs</li>
+            <li>Prevents major backups and overflows</li>
+            <li>Fast, friendly local service</li>
+          </ul>
+          <div class="service-cta">
+            For drain cleaning, call (410) 376-6164
+          </div>
+        </div>
+
+        <!-- Other -->
+        <div class="service-block">
+          <h3>Other Plumbing Services</h3>
+          <div class="service-tagline">General Plumbing &amp; Troubleshooting</div>
+          <p>
+            Have a plumbing issue that doesn’t fit neatly into a box? We offer <strong>general plumbing troubleshooting and repair</strong> for a wide variety of problems.
+          </p>
+          <p><strong>Common customer problems:</strong></p>
+          <ul>
+            <li>Strange noises in pipes</li>
+            <li>Odors coming from drains</li>
+            <li>Poor water pressure throughout the home</li>
+          </ul>
+          <p><strong>Step-by-step workflow:</strong></p>
+          <ul>
+            <li>Listen to your concerns and symptoms</li>
+            <li>Perform a thorough plumbing inspection</li>
+            <li>Explain findings and recommend solutions</li>
+            <li>Complete repairs with clear pricing</li>
+          </ul>
+          <p><strong>Benefits:</strong></p>
+          <ul>
+            <li>One trusted team for all plumbing needs</li>
+            <li>13+ years of experience solving tricky issues</li>
+            <li>Friendly, family-owned service with guaranteed repairs</li>
+          </ul>
+          <div class="service-cta">
+            Not sure what’s wrong? Call (410) 376-6164
+          </div>
+        </div>
+      </section>
+
+      <!-- About Page -->
+      <section id="about" class="section">
+        <h2 class="section-title">About Prime Plumbing</h2>
+        <p class="section-subtitle">
+          A family-owned plumbing company built on honesty, craftsmanship, and friendly service for the 21036 community.
+        </p>
+
+        <div class="about-grid">
+          <div class="about-box">
+            <h3>Our Story</h3>
+            <p>
+              <strong>Prime Plumbing</strong> started as a small, <strong>family-owned</strong> local business dedicated to treating customers like neighbors. Over <strong>13+ years</strong>, we’ve grown through word-of-mouth, one happy customer at a time, by focusing on <strong>honest advice, quality workmanship, and friendly service</strong>.
+            </p>
+            <p style="margin-top:0.5rem;">
+              From day one, our goal has been simple: make plumbing easier and less stressful for homeowners in the <strong>21036 area</strong>. Today, we’re proud to be recognized as a <strong>BBB Accredited A+ rated company</strong> that people turn to for both emergencies and everyday repairs.
+            </p>
+
+            <h3 style="margin-top:1.1rem;">Mission Statement</h3>
+            <p>
+              Our mission is to provide <strong>reliable, friendly, and professional plumbing services</strong> with <strong>honest flat rate pricing</strong> and <strong>guaranteed repairs</strong>, while respecting every home and family we serve.
+            </p>
+
+            <h3 style="margin-top:1.1rem;">Core Values</h3>
+            <ul class="values-list">
+              <li><strong>Integrity</strong> – Do the right thing, even when no one is looking.</li>
+              <li><strong>Respect</strong> – Treat every home like our own; protect floors, fixtures, and personal space.</li>
+              <li><strong>Reliability</strong> – Show up when we say we will, and be there 24/7 when emergencies strike.</li>
+              <li><strong>Quality</strong> – Use proven techniques and materials for long-lasting repairs.</li>
+              <li><strong>Community</strong> – Support and serve the local neighborhoods around 21036.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="about-box">
+              <h3>Owner &amp; Team</h3>
+              <div class="owner-highlight">
+                <strong>Owner: Family Owned</strong><br />
+                Prime Plumbing is <strong>family-owned &amp; operated</strong>, which means you’re working with people who are personally invested in the quality of your experience.
+              </div>
+              <p>
+                The owners and leadership team are active in daily operations and set the standard for our technicians’ professionalism and friendliness.
+              </p>
+              <p style="margin-top:0.5rem;">
+                Our technicians:
+              </p>
+              <ul class="values-list">
+                <li>Are trained and experienced in a wide range of plumbing services</li>
+                <li>Wear shoe covers (“footies”) to keep your floors clean</li>
+                <li>Communicate clearly and respectfully</li>
+                <li>Take pride in leaving your home cleaner than they found it</li>
+              </ul>
+            </div>
+
+            <div class="about-box" style="margin-top:1rem;">
+              <h3>Experience &amp; Community</h3>
+              <p>
+                With <strong>13+ years in business</strong>, Prime Plumbing has:
+              </p>
+              <ul class="values-list">
+                <li>Repaired countless water heaters, faucets, leaks, and drains</li>
+                <li>Helped local families through urgent water line breaks and sewer issues</li>
+                <li>Grown through repeat customers and referrals thanks to our guaranteed repairs</li>
+              </ul>
+              <p style="margin-top:0.5rem;">
+                We’re based in the <strong>21036 area</strong> and consider it home. Our team supports local families, small businesses, and community events whenever possible, and we’re proud to be the kind of local service provider you can recommend to your neighbors.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Page -->
+      <section id="contact" class="section">
+        <h2 class="section-title">Contact Prime Plumbing</h2>
+        <p class="section-subtitle">
+          Need plumbing help right now or want to schedule a convenient appointment? Prime Plumbing is here for you <strong>24/7</strong> with friendly, professional service and flat rate pricing.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-box">
+            <h3>Call Us – Fastest Response</h3>
+            <p class="contact-highlight">
+              Speak directly with a real person who can help you describe your issue and get it on the schedule.
+            </p>
+            <div class="contact-callout">
+              <strong>📞 Click-to-Call:</strong><br />
+              <a href="tel:14103766164"><strong>(410) 376-6164</strong></a><br />
+              <span>Open 24hrs – Emergency &amp; Same-Day Service Available</span>
+            </div>
+            <div class="contact-details">
+              <p><strong>Phone:</strong> (410) 376-6164</p>
+              <p><strong>Email:</strong> Currently not available – please call us for the fastest service.</p>
+              <p><strong>Hours:</strong> Open 24 Hours, 7 Days a Week</p>
+              <p><strong>Emergency Services:</strong> Yes – 24/7 emergency plumbing</p>
+            </div>
+          </div>
+
+          <div class="contact-box">
+            <h3>Emergency Instructions</h3>
+            <p>
+              For urgent plumbing emergencies such as:
+            </p>
+            <ul class="contact-fields-list">
+              <li>Burst or leaking pipe</li>
+              <li>Overflowing toilet</li>
+              <li>Major water line break</li>
+              <li>Sewer backup or strong sewage odors</li>
+            </ul>
+            <p style="margin-top:0.5rem;">
+              <strong>Step 1:</strong> Turn off the main water supply if it’s safe to do so.<br />
+              <strong>Step 2:</strong> Avoid using affected fixtures or drains.<br />
+              <strong>Step 3:</strong> <strong>Call us immediately at (410) 376-6164.</strong>
+            </p>
+
+            <h3 style="margin-top:1.1rem;">Contact “Form” Fields (List Only)</h3>
+            <p class="seo-note">
+              If you prefer to keep notes before calling, here are helpful details to have ready:
+            </p>
+            <ul class="contact-fields-list">
+              <li>Full Name</li>
+              <li>Phone Number</li>
+              <li>Service Address (21036 or nearby)</li>
+              <li>Type of Problem (leak, clog, water heater, etc.)</li>
+              <li>How long the issue has been happening</li>
+              <li>Best time to reach you</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEO Package (for site owner) -->
+      <section class="section">
+        <h2 class="section-title">SEO Reference (For Site Owner)</h2>
+        <p class="section-subtitle">
+          These meta titles, descriptions, and keywords are included here as a quick SEO guide when configuring search engine settings for this site.
+        </p>
+
+        <div class="contact-box" style="margin-bottom:1.2rem;">
+          <h3>Meta Titles</h3>
+          <ul class="seo-list">
+            <li><strong>Homepage:</strong> Prime Plumbing | 24/7 Friendly Plumbers in 21036 | Family-Owned &amp; A+ Rated</li>
+            <li><strong>Services Page:</strong> Plumbing Services in 21036 | Leak Repair, Drains, Water Heaters – Prime Plumbing</li>
+            <li><strong>About Page:</strong> About Prime Plumbing | Family-Owned 24/7 Plumber in 21036</li>
+            <li><strong>Contact Page:</strong> Contact Prime Plumbing | 24/7 Emergency Plumber in 21036 | Call (410) 376-6164</li>
+          </ul>
+        </div>
+
+        <div class="contact-box" style="margin-bottom:1.2rem;">
+          <h3>Meta Descriptions</h3>
+          <ul class="seo-list">
+            <li><strong>Homepage:</strong> Prime Plumbing is a family-owned, BBB A+ rated plumber serving 21036. Open 24hrs for leak repair, drain cleaning, water heaters &amp; more. Flat rate pricing &amp; guaranteed repairs.</li>
+            <li><strong>Services Page:</strong> Explore Prime Plumbing’s full plumbing services in 21036: leak detection, faucet install &amp; repair, water heaters, garbage disposals, sewer &amp; pipe repair, drain cleaning and more.</li>
+            <li><strong>About Page:</strong> Learn about Prime Plumbing, a family-owned plumber with 13+ years of experience in 21036. Friendly technicians, 24/7 emergency service, flat rate pricing &amp; guaranteed repairs.</li>
+            <li><strong>Contact Page:</strong> Need a plumber in 21036? Contact Prime Plumbing 24/7 at (410) 376-6164 for emergency plumbing, leak repair, drains, and water heater service. Family-owned &amp; BBB A+ rated.</li>
+          </ul>
+        </div>
+
+        <div class="contact-box">
+          <h3>Local Plumbing Keywords &amp; Internal Linking</h3>
+          <p class="seo-note"><strong>Suggested local keywords:</strong></p>
+          <ul class="seo-list">
+            <li>plumber 21036</li>
+            <li>plumbing company 21036</li>
+            <li>emergency plumber 21036</li>
+            <li>24/7 plumber near me</li>
+            <li>leak detection 21036</li>
+            <li>water heater repair 21036</li>
+            <li>water heater installation 21036</li>
+            <li>drain cleaning 21036</li>
+            <li>unclog drain 21036</li>
+            <li>faucet repair 21036</li>
+            <li>faucet installation 21036</li>
+            <li>garbage disposal repair 21036</li>
+            <li>garbage disposal installation 21036</li>
+            <li>sewer line repair 21036</li>
+            <li>pipe repair 21036</li>
+            <li>family-owned plumbing company 21036</li>
+          </ul>
+
+          <p class="seo-note" style="margin-top:0.7rem;"><strong>Suggested internal linking structure:</strong></p>
+          <ul class="seo-list">
+            <li><strong>Homepage</strong> links to Services, About, and Contact sections.</li>
+            <li><strong>Service cards</strong> link down to detailed service blocks on this page.</li>
+            <li><strong>About section</strong> references and links back to Services and Contact.</li>
+            <li><strong>Contact section</strong> links back to Services for more details.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-col">
+          <strong>Prime Plumbing</strong>
+          <div>Friendly, 24/7 local plumbing service in 21036 and surrounding communities.</div>
+        </div>
+        <div class="footer-col">
+          <strong>Contact</strong>
+          <div>Phone: <a href="tel:14103766164" style="color:#fff;">(410) 376-6164</a></div>
+          <div>Email: None – please call us</div>
+          <div>Open 24 Hours • 7 Days a Week</div>
+        </div>
+        <div class="footer-col">
+          <strong>Highlights</strong>
+          <div class="footer-badges">
+            <span class="footer-badge">Family-Owned &amp; Operated</span>
+            <span class="footer-badge">BBB Accredited A+ Rated</span>
+            <span class="footer-badge">24/7 Emergency Service</span>
+            <span class="footer-badge">Flat Rate Pricing</span>
+            <span class="footer-badge">Guaranteed Repairs</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; Prime Plumbing. All rights reserved.
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
